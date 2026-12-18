@@ -51,6 +51,7 @@
   background: conic-gradient(from 200deg, #FFD2BA, #FFEEBC, #C9F1DE, #E0D6FF, #FFD2BA);
   filter: blur(17px); opacity: .85;
 }
+.lg-avatar picture { display: block; width: 100%; height: 100%; }
 .lg-avatar img {
   position: relative; width: 100%; height: 100%; object-fit: cover;
   border-radius: 42px; border: 6px solid rgba(255, 255, 255, .96);

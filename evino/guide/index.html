@@ -12,6 +12,7 @@
   <link rel="icon" type="image/png" href="../assets/favicon.png">
   <link rel="stylesheet" href="../assets/style.css">
   <link rel="stylesheet" href="../assets/guide.css">
+  <link rel="preload" as="image" href="../assets/avatar.webp" type="image/webp" fetchpriority="high">
 </head>
 <body id="top">
 
@@ -84,7 +85,10 @@
 
       <div class="lg-hero-side">
         <div class="lg-avatar">
-          <img src="../assets/avatar.png" alt="노트북을 든 에비노 3D 파스텔 AI 아바타" width="190" height="190">
+          <picture>
+            <source srcset="../assets/avatar.webp" type="image/webp">
+            <img src="../assets/avatar.png" alt="노트북을 든 에비노 3D 파스텔 AI 아바타" width="190" height="190" fetchpriority="high" decoding="async">
+          </picture>
           <span class="lg-avatar-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sparkle"/></svg> 에비노 <span class="en">EVINO</span></span>
         </div>
       </div>
