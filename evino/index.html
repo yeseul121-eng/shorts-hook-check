@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>에비노 | AI 이커머스 · 무료 자료실 &amp; 수익화 채널</title>
+  <meta name="description" content="AI 팀과 함께 1인 이커머스 수익화 파이프라인을 실험하고 공유해요. 무료 AI·이커머스 자료실, 댓글 자료실, 1:1 마케팅·전자책, 디지털 템플릿 샵을 한곳에서.">
+  <meta name="theme-color" content="#FFF9F2">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body id="top">
+
+<!-- icon sprite -->
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+  <symbol id="i-sparkle" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1.6c1.05 6.15 4.25 9.35 10.4 10.4-6.15 1.05-9.35 4.25-10.4 10.4C10.95 16.25 7.75 13.05 1.6 12 7.75 10.95 10.95 7.75 12 1.6Z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12h14M12.5 6l6 6-6 6"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M12 19V5M6 11l6-6 6 6"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M13.5 5h5.5v5.5M19 5l-8.5 8.5M18 14v4a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18V7a1.5 1.5 0 0 1 1.5-1.5H10"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5.4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.1" cy="6.9" r="1.35" fill="currentColor"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 6.4C10.5 5.1 8.4 4.4 5.5 4.4v13.2c2.9 0 5 .7 6.5 2 1.5-1.3 3.6-2 6.5-2V4.4c-2.9 0-5 .7-6.5 2Zm0 0v13.2"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 20l4.3-1.1L18.6 8.6a2.15 2.15 0 0 0-3.05-3.05L5.2 15.9 4 20ZM13.8 7.3l3.05 3.05"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5.6 8.2h12.8l1 11.3H4.6l1-11.3ZM9 8.2a3 3 0 0 1 6 0"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 5h14a1.6 1.6 0 0 1 1.6 1.6v8A1.6 1.6 0 0 1 19 16.2h-6.8L7.5 20v-3.8H5A1.6 1.6 0 0 1 3.4 14.6v-8A1.6 1.6 0 0 1 5 5Z"/></symbol>
+  <symbol id="i-chat-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 5h14a1.6 1.6 0 0 1 1.6 1.6v8A1.6 1.6 0 0 1 19 16.2h-6.8L7.5 20v-3.8H5A1.6 1.6 0 0 1 3.4 14.6v-8A1.6 1.6 0 0 1 5 5Z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M8.6 10.6l2.2 2.2 4.4-4.4"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3.2" y="5.4" width="17.6" height="13.2" rx="3.2" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4.6 8.4l7.4 5.4 7.4-5.4"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><rect x="3.4" y="4.6" width="17.2" height="14.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="2"/><path fill="currentColor" d="M10.4 8.8l5.2 3.2-5.2 3.2V8.8Z"/></symbol>
+  <symbol id="i-bot" viewBox="0 0 24 24"><rect x="4.4" y="8" width="15.2" height="10.6" rx="3.4" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 8V4.6"/><circle cx="12" cy="3.8" r="1.4" fill="currentColor"/><circle cx="9.3" cy="13.2" r="1.35" fill="currentColor"/><circle cx="14.7" cy="13.2" r="1.35" fill="currentColor"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M9.4 16.4h5.2"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M2.6 12.6v2M21.4 12.6v2"/></symbol>
+  <symbol id="i-book2" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6.5 3.8h11A1.7 1.7 0 0 1 19.2 5.5v13a1.7 1.7 0 0 1-1.7 1.7h-11a1.7 1.7 0 0 1-1.7-1.7v-13A1.7 1.7 0 0 1 6.5 3.8ZM8.2 8.4h7.6M8.2 12.2h7.6M8.2 16h4.6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12.8l4.4 4.4L19 7.2"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/></symbol>
+  <symbol id="i-sticker" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3.4a8.6 8.6 0 1 0 8.6 8.6c0-.6-.1-1-.3-1.4l-6.9-6.9c-.4-.2-.8-.3-1.4-.3Z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M13.4 3.8v5.2a2 2 0 0 0 2 2h4.8"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 4v11M7.6 11l4.4 4.4L16.4 11M5 19.2h14"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.4" width="14" height="9.6" rx="2.6" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M8.4 10.4V8a3.6 3.6 0 0 1 7.2 0v2.4"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.4" y="8.4" width="11.2" height="11.2" rx="3" fill="none" stroke="currentColor" stroke-width="2.1"/><path fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M15.6 8.4V7a2.4 2.4 0 0 0-2.4-2.4H7A2.4 2.4 0 0 0 4.6 7v6.2A2.4 2.4 0 0 0 7 15.6h1.4"/></symbol>
+</svg>
+
+<!-- pastel canvas -->
+<div class="bg" aria-hidden="true"></div>
+<div class="blob b1" aria-hidden="true"></div>
+<div class="blob b2" aria-hidden="true"></div>
+<div class="blob b3" aria-hidden="true"></div>
+<div class="blob b4" aria-hidden="true"></div>
+
+<!-- ================= 미니 헤더 ================= -->
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="#top" aria-label="에비노 맨 위로">
+      <span class="brand-avatar"><img src="assets/avatar-128.png" alt="에비노 AI 아바타"></span>
+      <span class="brand-name">에비노</span>
+      <span class="brand-en">EVINO</span>
+    </a>
+    <a class="btn-contact" href="#contact">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chat"/></svg>
+      협업·상담 문의
+    </a>
+  </div>
+</header>
+
+<main>
+  <!-- ================= 프로필 카드 ================= -->
+  <section class="hero wrap" aria-label="에비노 프로필">
+    <div class="profile-card">
+      <span class="spark s1" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-sparkle"/></svg></span>
+      <span class="spark s2" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-sparkle"/></svg></span>
+      <span class="spark s3" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-sparkle"/></svg></span>
+      <span class="spark s4" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-sparkle"/></svg></span>
+
+      <div class="profile-inner">
+        <div class="avatar-wrap">
+          <img src="assets/avatar.png" alt="노트북을 든 에비노 3D 파스텔 AI 아바타" width="218" height="218">
+          <span class="avatar-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sparkle"/></svg> AI 팀 운영 중</span>
+        </div>
+
+        <div class="profile-info">
+          <span class="eyebrow"><span class="pulse"></span> AI 이커머스 크리에이터</span>
+          <h1 class="profile-name">에비노 <span class="bar">|</span> AI 이커머스</h1>
+          <p class="profile-handle">@evino_partners</p>
+          <p class="tagline">AI 팀과 함께 <mark>1인 이커머스 수익화 파이프라인</mark>을 실험하고 공유해요.</p>
+
+          <ul class="chips" aria-label="핵심 영역">
+            <li class="chip butter"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sparkle"/></svg> AI 툴</li>
+            <li class="chip peach"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pen"/></svg> 블로그·SNS</li>
+            <li class="chip mint"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-book"/></svg> 전자책</li>
+            <li class="chip lilac"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-bag"/></svg> 디지털 샵</li>
+          </ul>
+
+          <div class="sns-row">
+            <a class="sns-btn" href="https://www.instagram.com/evino_partners/" target="_blank" rel="noopener">
+              <span class="sns-ic ig"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ig"/></svg></span>
+              <span class="sns-txt"><b>Instagram</b><span>@evino_partners</span></span>
+            </a>
+            <a class="sns-btn" href="https://www.threads.com/@evino_partners" target="_blank" rel="noopener">
+              <span class="sns-ic th" aria-hidden="true">@</span>
+              <span class="sns-txt"><b>Threads</b><span>@evino_partners</span></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 빠른 탐색 pill ================= -->
+  <nav class="quick wrap" aria-label="빠른 탐색">
+    <div class="quick-dock">
+      <a class="qp butter" href="#free-guides"><span class="qp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-book"/></svg></span>무료 AI 가이드</a>
+      <a class="qp peach" href="#comment-vault"><span class="qp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chat"/></svg></span>댓글 자료실</a>
+      <a class="qp mint" href="#services"><span class="qp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-target"/></svg></span>1:1 마케팅·전자책</a>
+      <a class="qp lilac" href="#shop"><span class="qp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-bag"/></svg></span>디지털 템플릿 샵</a>
+      <a class="qp pink" href="#contact"><span class="qp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mail"/></svg></span>협업 문의</a>
+    </div>
+  </nav>
+
+  <!-- ================= 무료 자료실 ================= -->
+  <section class="section wrap" id="free-guides">
+    <div class="sec-head reveal">
+      <span class="sec-eyebrow"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sparkle"/></svg> FREE LIBRARY <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sparkle"/></svg></span>
+      <h2 class="sec-title">무료 AI·이커머스 자료실</h2>
+      <p class="sec-sub">DM 못 받은 팔로워도 여기서 바로 받아가요. 지금 열려 있는 자료만 골랐어요.</p>
+    </div>
+
+    <!-- 추천 무료 가이드 (리드마그넷) -->
+    <a class="lead-card reveal" href="guide/" aria-label="무료 가이드 보기: 1인 이커머스 AI 수익화 파이프라인 3단계 + 실전 프롬프트 3종">
+      <div class="lead-copy">
+        <span class="lead-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sparkle"/></svg> NEW · 무료 가이드</span>
+        <h3 class="lead-title">1인 이커머스 AI 수익화 파이프라인 <em>3단계</em> <span class="lead-plus">+ 실전 프롬프트 3종</span></h3>
+        <p class="lead-desc">소재 실측 → 블로그·쇼츠·상세페이지 제작 → 쿠팡 파트너스·크티·숨고 수익화 연결. 3단계 비교 카드와 <b>복사 버튼 한 번으로 붙여넣는 실전 프롬프트 3종</b>을 무료로 담았어요.</p>
+        <span class="lead-cta">무료 가이드 보기 <span class="lead-arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></span></span>
+      </div>
+      <div class="lead-visual" aria-hidden="true">
+        <div class="lv-card">
+          <div class="lv-head">
+            <span class="lv-no">01</span>
+            <span class="lv-title">시장 실측 리서처 프롬프트</span>
+          </div>
+          <div class="lv-lines">
+            <span></span><span></span><span></span><span></span>
+          </div>
+          <div class="lv-foot">
+            <span class="lv-steps">프롬프트 3종 · 원클릭 복사</span>
+            <span class="lv-copy"><svg viewBox="0 0 24 24"><use href="#i-copy"/></svg> 복사</span>
+          </div>
+        </div>
+      </div>
+    </a>
+
+    <div class="guide-grid">
+      <!-- 1. 쇼츠 훅 진단 키트 -->
+      <article class="guide peach reveal d1">
+        <div class="g-top">
+          <span class="g-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg></span>
+          <span class="g-tag"><span class="dot"></span>무료 미리보기</span>
+        </div>
+        <h3 class="g-title">쇼츠 훅 진단 키트 · 첫 3초 체크</h3>
+        <p class="g-desc">100만 조회 쇼츠 30편을 대조해 뽑은 42가지 검수 기준. 첫 3초 항목 10개가 들어 있어요. 구성과 미리보기는 무료로 볼 수 있어요.</p>
+        <div class="g-mock" aria-hidden="true">
+          <div class="mk-row"><span class="mk-check"><svg viewBox="0 0 24 24"><use href="#i-check"/></svg></span>첫 장면 0.5초 안에 상황이 읽히나요?</div>
+          <div class="mk-row"><span class="mk-check"><svg viewBox="0 0 24 24"><use href="#i-check"/></svg></span>3초 안에 질문·궁금증을 남겼나요?</div>
+          <div class="mk-row"><span class="mk-check"><svg viewBox="0 0 24 24"><use href="#i-check"/></svg></span>첫 자막이 훅 역할을 하나요?</div>
+        </div>
+        <a class="g-cta" href="https://yeseul121-eng.github.io/shorts-hook-check/" target="_blank" rel="noopener">미리보기 보기<span class="g-arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+        <p class="g-note">키트 구성·가격까지 한 페이지에서 확인해요</p>
+      </article>
+
+      <!-- 2. AI 직원 5명 셋업 가이드 -->
+      <article class="guide mint reveal d2">
+        <div class="g-top">
+          <span class="g-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-bot"/></svg></span>
+          <span class="g-tag"><span class="dot"></span>댓글 키워드 → DM</span>
+        </div>
+        <h3 class="g-title">AI 직원 5명 이커머스 셋업 가이드</h3>
+        <p class="g-desc">견적·콘텐츠·상품·제휴·정산. 1인 수익화 파이프라인을 AI 직원 5명에게 나눠 맡기는 셋업 문서예요.</p>
+        <div class="g-mock" aria-hidden="true">
+          <div class="mk-pipe">
+            <div class="mk-step"><span class="mk-dot">1</span><span>견적</span></div>
+            <div class="mk-step"><span class="mk-dot">2</span><span>콘텐츠</span></div>
+            <div class="mk-step"><span class="mk-dot">3</span><span>상품</span></div>
+            <div class="mk-step"><span class="mk-dot">4</span><span>제휴</span></div>
+            <div class="mk-step"><span class="mk-dot">5</span><span>정산</span></div>
+          </div>
+          <p class="mk-cap">승인·검수·결제는 사장님 몫!</p>
+        </div>
+        <a class="g-cta" href="https://ig.me/m/evino_partners" target="_blank" rel="noopener">인스타 DM으로 받기<span class="g-arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+        <p class="g-note">댓글에 ‘파이프라인’을 남겨도 보내드려요</p>
+      </article>
+
+      <!-- 3. 한글 워크북 무료 샘플 -->
+      <article class="guide lilac reveal d2">
+        <div class="g-top">
+          <span class="g-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-book2"/></svg></span>
+          <span class="g-tag"><span class="dot"></span>Gumroad · 무료 샘플</span>
+        </div>
+        <h3 class="g-title">한글 워크북 무료 샘플 3장</h3>
+        <p class="g-desc">A4·Letter·GoodNotes PDF로 바로 쓰는 한글 자음·모음 연습 3장이에요. 마음에 들면 40장 워크북도 있어요.</p>
+        <div class="g-mock" aria-hidden="true">
+          <div class="mk-pages">
+            <span class="mk-page">가</span><span class="mk-page">나</span><span class="mk-page">다</span>
+          </div>
+          <p class="mk-cap">A4 · Letter · GoodNotes 대응 · 바로 인쇄</p>
+        </div>
+        <a class="g-cta" href="https://yeseul41.gumroad.com/l/hangul-free-sample" target="_blank" rel="noopener">무료 샘플 받기<span class="g-arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+        <p class="g-note">40장 워크북은 $4.99(약 6,700원) · 영문 안내</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= 댓글 자료실 ================= -->
+  <section class="section wrap" id="comment-vault">
+    <div class="vault reveal">
+      <div class="vault-left">
+        <span class="sec-eyebrow"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sparkle"/></svg> COMMENT VAULT</span>
+        <h2 class="vault-title">DM 못 받은 사람?<br><em>댓글 자료 전부 여기</em></h2>
+        <p class="vault-desc">인스타·스레드 게시물에 키워드를 댓글로 남기면 DM으로 자료를 보내드려요. DM이 안 왔거나 놓쳤다면, 아래 키워드를 기억해 두고 자료실에서 바로 받아가세요.</p>
+        <div class="kw-row" aria-label="댓글 키워드">
+          <span class="kw-pill"><i>#</i> 파이프라인 <span class="kw-t">셋업 가이드</span></span>
+          <span class="kw-pill"><i>#</i> 후킹 <span class="kw-t">쇼츠 첫 3초 체크</span></span>
+          <span class="kw-pill"><i>#</i> 한글 <span class="kw-t">워크북 무료 샘플</span></span>
+          <a class="kw-pill kw-link" href="guide/"><i>#</i> 프롬프트 <span class="kw-t">실전 프롬프트 3종 무료 가이드</span></a>
+        </div>
+        <div class="vault-btns">
+          <a class="v-btn dark" href="https://www.instagram.com/evino_partners/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ig"/></svg> 인스타그램에서 보기</a>
+          <a class="v-btn glass" href="https://www.threads.com/@evino_partners" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chat"/></svg> 스레드에서 보기</a>
+        </div>
+      </div>
+
+      <div class="vault-card">
+        <div class="vc-head">
+          <span class="vc-lock"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-lock"/></svg></span>
+          <b>댓글 키워드 인덱스</b>
+          <span>VAULT</span>
+        </div>
+        <a class="vc-row r1" href="#free-guides"><span class="vc-kw">파이프라인</span><span class="vc-t">AI 직원 5명 셋업 가이드</span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="vc-row r2" href="#free-guides"><span class="vc-kw">후킹</span><span class="vc-t">쇼츠 훅 진단 키트 · 첫 3초</span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="vc-row r3" href="#free-guides"><span class="vc-kw">한글</span><span class="vc-t">한글 워크북 무료 샘플 3장</span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="vc-row r4" href="guide/"><span class="vc-kw">프롬프트</span><span class="vc-t">1인 이커머스 AI 수익화 파이프라인 3단계 + 프롬프트 3종</span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 4대 채널 ================= -->
+  <section class="section wrap" id="channels">
+    <div class="sec-head reveal">
+      <span class="sec-eyebrow"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sparkle"/></svg> EVINO CHANNELS <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sparkle"/></svg></span>
+      <h2 class="sec-title">에비노 수익화 4대 채널</h2>
+      <p class="sec-sub">상담이 필요할 때, 실전 노하우가 필요할 때, 디지털 굿즈가 필요할 때 — 지금 열려 있는 채널이에요.</p>
+    </div>
+
+    <div class="ch-group" id="services">
+      <div class="ch-label">
+        <span class="cl-dot" style="background:#FFB28F"></span>
+        <b>1:1 마케팅 · 전자책</b>
+        <span>상담부터 실전 노하우까지</span>
+        <span class="cl-line"></span>
+      </div>
+      <div class="ch-grid">
+        <!-- 숨고 -->
+        <a class="channel mint reveal d1" href="https://soomgo.com/profile/users/19617858" target="_blank" rel="noopener">
+          <div class="ch-head">
+            <span class="ch-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chat-check"/></svg></span>
+            <span class="ch-name"><b>숨고</b><span>1:1 마케팅·블로그·숏폼 상담/견적</span></span>
+            <span class="ch-ext"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ext"/></svg></span>
+          </div>
+          <p class="ch-desc">블로그·SNS·숏폼 마케팅 고민을 요청서로 남기면, 상황에 맞는 방향과 견적을 제안해 드려요. 1:1로 편하게 상담해요.</p>
+          <div class="ch-tags"><span class="ch-tag">블로그 마케팅</span><span class="ch-tag">인스타·스레드</span><span class="ch-tag">쇼츠·숏폼</span></div>
+          <div class="ch-cta">숨고에서 상담 보기 <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+        </a>
+
+        <!-- 크몽 -->
+        <a class="channel butter reveal d2" href="https://kmong.com/@%EB%B9%85%EB%B3%B4%EC%98%A4%EC%8A%A4" target="_blank" rel="noopener">
+          <div class="ch-head">
+            <span class="ch-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-book2"/></svg></span>
+            <span class="ch-name"><b>크몽</b><span>실전 쇼츠·마케팅 전자책</span></span>
+            <span class="ch-ext"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ext"/></svg></span>
+          </div>
+          <p class="ch-desc">초보도 바로 따라 하는 쇼츠 훅과 마케팅 실전 노하우를 전자책으로 정리했어요. 결제 후 바로 읽을 수 있어요.</p>
+          <div class="ch-tags"><span class="ch-tag">쇼츠 훅</span><span class="ch-tag">마케팅 전자책</span><span class="ch-tag">디지털 파일</span></div>
+          <div class="ch-cta">크몽에서 전자책 보기 <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+        </a>
+      </div>
+    </div>
+
+    <div class="ch-group" id="shop">
+      <div class="ch-label">
+        <span class="cl-dot" style="background:#A691F2"></span>
+        <b>디지털 템플릿 샵</b>
+        <span>결제 후 바로 다운로드</span>
+        <span class="cl-line"></span>
+      </div>
+      <div class="ch-grid">
+        <!-- Etsy -->
+        <a class="channel peach reveal d1" href="https://www.etsy.com/shop/EBINO" target="_blank" rel="noopener">
+          <div class="ch-head">
+            <span class="ch-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sticker"/></svg></span>
+            <span class="ch-name"><b>Etsy</b><span>EVINO 디지털 플래너·스티커 샵</span></span>
+            <span class="ch-ext"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ext"/></svg></span>
+          </div>
+          <p class="ch-desc">파스텔톤 디지털 플래너와 스티커, 한글 학습 프린터블. 태블릿에서 바로 쓰는 디지털 굿즈예요.</p>
+          <div class="ch-tags"><span class="ch-tag">디지털 플래너</span><span class="ch-tag">한글 스티커</span><span class="ch-tag">한글 프린터블</span></div>
+          <div class="ch-cta">Etsy 샵 구경하기 <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+        </a>
+
+        <!-- Gumroad -->
+        <a class="channel lilac reveal d2" href="https://yeseul41.gumroad.com" target="_blank" rel="noopener">
+          <div class="ch-head">
+            <span class="ch-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-download"/></svg></span>
+            <span class="ch-name"><b>Gumroad</b><span>한글 워크북·무료 샘플</span></span>
+            <span class="ch-ext"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ext"/></svg></span>
+          </div>
+          <p class="ch-desc">한글 자음·모음 워크북 40장과 무료 샘플 3장. A4·Letter·GoodNotes PDF로 바로 인쇄하거나 필기해요.</p>
+          <div class="ch-tags"><span class="ch-tag">한글 워크북 40p</span><span class="ch-tag">무료 샘플 3p</span><span class="ch-tag">영문 안내</span></div>
+          <div class="ch-cta">Gumroad에서 받기 <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 협업·상담 문의 ================= -->
+  <section class="section wrap" id="contact">
+    <div class="contact-panel reveal">
+      <span class="contact-spark cs1" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-sparkle"/></svg></span>
+      <span class="contact-spark cs2" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-sparkle"/></svg></span>
+      <span class="contact-spark cs3" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-sparkle"/></svg></span>
+      <span class="contact-spark cs4" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-sparkle"/></svg></span>
+
+      <span class="sec-eyebrow"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sparkle"/></svg> CONTACT <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sparkle"/></svg></span>
+      <h2 class="contact-title">협업·상담 문의</h2>
+      <p class="contact-desc">브랜드 협업, 블로그·SNS 마케팅 상담, 전자책·디지털 템플릿 제작 문의를 환영해요. 인스타그램 DM이나 숨고 요청서로 편하게 남겨 주세요.</p>
+      <div class="contact-btns">
+        <a class="c-btn dark" href="https://ig.me/m/evino_partners" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chat"/></svg> 인스타그램 DM 보내기</a>
+        <a class="c-btn glass" href="https://soomgo.com/profile/users/19617858" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chat-check"/></svg> 숨고로 상담 요청</a>
+        <a class="c-btn glass" href="https://www.threads.com/@evino_partners" target="_blank" rel="noopener"><span class="c-at" aria-hidden="true">@</span> 스레드 @evino_partners</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <span class="foot-brand"><img src="assets/avatar-128.png" alt=""> 에비노 | AI 이커머스 <span class="en">EVINO</span></span>
+    <span>© 2026 EVINO · 프로필 아바타는 AI로 생성한 이미지예요.</span>
+  </div>
+</footer>
+
+<a class="to-top" href="#top" aria-label="맨 위로"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-up"/></svg></a>
+
+</body>
+</html>
