@@ -601,7 +601,7 @@ a.kw-pill .kw-t { border-bottom: 1px solid rgba(111, 94, 107, .3); }
 .ch-grid.three { grid-template-columns: repeat(3, 1fr); }
 .channel {
   position: relative; overflow: hidden;
-  display: block; padding: 26px 26px 22px; border-radius: 30px;
+  display: flex; flex-direction: column; padding: 26px 26px 22px; border-radius: 30px;
   background: rgba(255, 255, 255, .84);
   border: 1px solid rgba(255, 255, 255, .96);
   box-shadow: var(--shadow-card), inset 0 1px 0 #fff;
@@ -643,7 +643,7 @@ a.kw-pill .kw-t { border-bottom: 1px solid rgba(111, 94, 107, .3); }
   padding: 6px 12px; border-radius: 999px; font-size: 12.3px; font-weight: 700; letter-spacing: -.01em;
   color: var(--vtext); background: var(--vsoft); border: 1px solid rgba(255, 255, 255, .9);
 }
-.ch-cta { display: flex; align-items: center; gap: 7px; font-size: 14.5px; font-weight: 780; color: var(--ink); letter-spacing: -.015em; }
+.ch-cta { display: flex; align-items: center; gap: 7px; margin-top: auto; font-size: 14.5px; font-weight: 780; color: var(--ink); letter-spacing: -.015em; }
 .ch-cta svg { width: 16px; height: 16px; color: var(--vdot); transition: transform .25s ease; }
 .channel:hover .ch-cta svg { transform: translateX(3px); }
 
