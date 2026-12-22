@@ -297,6 +297,8 @@ h1, h2, h3, p { margin: 0; }
 .qp.lilac .qp-ic { color: var(--lilac-text); }
 .qp.pink   { background: linear-gradient(180deg, #FFEFF3, #FFD3E0); box-shadow: 0 14px 24px -16px rgba(242, 120, 154, .7), inset 0 1px 0 #fff; }
 .qp.pink .qp-ic { color: var(--pink-text); }
+.qp.dark   { background: linear-gradient(180deg, #4C3A48, #382B37); color: #fff; box-shadow: 0 14px 24px -16px rgba(60, 46, 58, .8), inset 0 1px 0 rgba(255, 255, 255, .18); }
+.qp.dark .qp-ic { color: #FFD98A; background: rgba(255, 255, 255, .16); }
 
 /* ---------- section headers ---------- */
 .sec-head { text-align: center; max-width: 720px; margin: 0 auto 30px; }
@@ -334,6 +336,7 @@ h1, h2, h3, p { margin: 0; }
 }
 .guide > * { position: relative; }
 .guide.peach  { --glow: #FFD2B8; --t1: #FFEBDD; --t2: #FFC7A8; --tink: #D65F3A; --vdot: #FF8E6C; }
+.guide.butter { --glow: #FFE7A8; --t1: #FFF8E2; --t2: #FFE5A8; --tink: #8F6411; --vdot: #E8A93A; }
 .guide.mint   { --glow: #BFEFD9; --t1: #E9FAF2; --t2: #BDEBD5; --tink: #1C8A6A; --vdot: #3DBE92; }
 .guide.lilac  { --glow: #DCCFFF; --t1: #F2ECFF; --t2: #D6C8FB; --tink: #6A52CC; --vdot: #8C76E8; }
 .g-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
@@ -404,6 +407,30 @@ h1, h2, h3, p { margin: 0; }
 .g-cta:hover { transform: translateY(-2px); box-shadow: 0 20px 30px -16px rgba(60, 46, 58, .8), inset 0 1px 0 rgba(255, 255, 255, .18); }
 .g-cta:hover .g-arrow { transform: translateX(3px); }
 .g-note { margin-top: 10px; text-align: center; font-size: 12px; font-weight: 560; color: var(--ink-3); letter-spacing: -.01em; }
+
+/* ---------- paid products ---------- */
+.paid-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; align-items: stretch; }
+.p-price {
+  display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px;
+  background: rgba(255, 255, 255, .78); border: 1px solid rgba(255, 255, 255, .96);
+  border-radius: 18px; padding: 12px 14px; margin-bottom: 18px;
+  box-shadow: inset 0 1px 0 #fff, 0 10px 20px -18px rgba(120, 90, 80, .5);
+}
+.p-off {
+  align-self: center; padding: 4px 9px; border-radius: 999px;
+  font-size: 11.5px; font-weight: 780; letter-spacing: -.01em;
+  color: var(--tink); background: linear-gradient(155deg, var(--t1), var(--t2));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .8);
+  white-space: nowrap;
+}
+.p-now {
+  font-family: 'Poppins', 'Pretendard Variable', sans-serif;
+  font-size: 23px; font-weight: 700; letter-spacing: -.03em; line-height: 1.1; color: var(--ink);
+  white-space: nowrap;
+}
+.p-now small { font-family: 'Pretendard Variable', sans-serif; font-size: 13px; font-weight: 760; letter-spacing: -.01em; margin-left: 1px; }
+.p-was { font-size: 12.5px; font-weight: 620; color: var(--ink-3); text-decoration: line-through; white-space: nowrap; }
+.p-krw { font-size: 13px; font-weight: 700; color: var(--ink-2); letter-spacing: -.01em; white-space: nowrap; }
 
 /* ---------- featured lead magnet (무료 가이드) ---------- */
 .lead-card {
@@ -571,6 +598,7 @@ a.kw-pill .kw-t { border-bottom: 1px solid rgba(111, 94, 107, .3); }
 .ch-label span { font-size: 13px; font-weight: 600; color: var(--ink-3); }
 .ch-label .cl-line { flex: 1; height: 1px; background: linear-gradient(90deg, rgba(255, 255, 255, .9), rgba(255, 255, 255, 0)); }
 .ch-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.ch-grid.three { grid-template-columns: repeat(3, 1fr); }
 .channel {
   position: relative; overflow: hidden;
   display: block; padding: 26px 26px 22px; border-radius: 30px;
@@ -690,7 +718,9 @@ a.kw-pill .kw-t { border-bottom: 1px solid rgba(111, 94, 107, .3); }
 /* ---------- responsive ---------- */
 @media (max-width: 980px) {
   .guide-grid { grid-template-columns: 1fr; max-width: 560px; margin: 0 auto; }
+  .paid-grid { grid-template-columns: 1fr; max-width: 560px; margin: 0 auto; }
   .ch-grid { grid-template-columns: 1fr; }
+  .ch-grid.three { grid-template-columns: 1fr; }
   .vault { grid-template-columns: 1fr; gap: 26px; }
   .profile-inner { gap: 30px; }
   .profile-name { font-size: 40px; }
