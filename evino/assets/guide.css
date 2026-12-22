@@ -273,6 +273,7 @@
 .cta-prod.peach  { --glow: #FFD2B8; --t1: #FFEBDD; --t2: #FFC7A8; --tink: #D65F3A; }
 .cta-prod.butter { --glow: #FFE7A8; --t1: #FFF8E2; --t2: #FFE5A8; --tink: #8F6411; }
 .cta-prod.lilac  { --glow: #DCCFFF; --t1: #F2ECFF; --t2: #D6C8FB; --tink: #6A52CC; }
+.cta-prod.mint   { --glow: #BFEFD9; --t1: #E9FAF2; --t2: #BDEBD5; --tink: #1C8A6A; }
 .cp-tag {
   align-self: flex-start; padding: 4px 10px; border-radius: 999px;
   font-size: 11.5px; font-weight: 780; letter-spacing: -.01em; color: var(--tink);
